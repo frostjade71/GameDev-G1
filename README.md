@@ -2,10 +2,9 @@
 
 # <a href="https://wordweavershccci.online"><img src="assets/menu/Word-Weavers.png" alt="Word Weavers Logo" width="400"></a>
 
-[![License: Educational](https://img.shields.io/badge/License-Educational-gray?style=for-the-badge)](LICENSE.md)
-[![PHP Version](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net/)
-[![Docker](https://img.shields.io/badge/Docker-Verified-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+![Production Status](https://img.shields.io/badge/Status-Archived-gray?style=for-the-badge)
+
+> **Archive Notice**: This project is currently **inactive**, but we remain **open to future suggestions and contributions**. It is primarily kept for thesis and reference purposes.
 
 A comprehensive web-based educational platform developed by Group 3 Computer Science Seniors at Holy Cross College of Carigara Incorporated in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science. This interactive platform, created under the thesis titled "Developing Educational Games for High School Language Arts: Design Principles and Effectiveness," helps learners improve their English skills through immersive language arts web games featuring vocabulary building, grammar challenges, and social learning features.
 
@@ -127,15 +126,9 @@ The platform implements an engaging educational game ecosystem:
 
 ## Contributing
 
-We welcome contributions!
+Contributions are welcomed, although the project is now archived. Please read the [CONTRIBUTING.md](CONTRIBUTING.md) for more details.
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/NewFeature`)
-3. Commit your changes (`git commit -m 'Add NewFeature'`)
-4. Push to the branch (`git push origin feature/NewFeature`)
-5. Open a Pull Request
-
-## License
+## ©️License
 
 This project is provided under a custom **Educational / Source Available License**. See the [LICENSE](LICENSE.md) file for details.
 
@@ -158,6 +151,15 @@ This project is provided under a custom **Educational / Source Available License
   [![Website](https://img.shields.io/badge/🌏-jaderbypenaranda.link-1e88e5)](https://gravatar.com/jaderbypenaranda) [![Email](https://img.shields.io/badge/📩-Contact-4caf50)](mailto:jaderbypenaranda@gmail.com)
 
 ---
+## 🎉Final Recognition
+
+This thesis project, **Word Weavers**, has been **successfully defended!** 
+
+We would like to extend our deepest gratitude to all the survey responders, participants, and everyone who contributed to this tremendous work. Your feedback and support were invaluable in bringing this research to life. 
+
+Thank you for being part of this journey!
+
+---
 
 <div align="left">
   <img src="assets/menu/ww_logo_main.webp" alt="Word Weavers Logo" height="40" style="vertical-align: middle; margin-right: 12px;">
@@ -165,7 +167,6 @@ This project is provided under a custom **Educational / Source Available License
   <span style="margin-left: 10px;"><i>Empowering Learners Through Interactive Education</i></span>
 </div>
 
----
 
-**Version**: 2.4.0
-**Last Updated**: February 15, 2026
+**Version**: 2.5.0
+**Last Updated**: April 03, 2026
